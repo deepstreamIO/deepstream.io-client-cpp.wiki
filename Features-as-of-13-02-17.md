@@ -1,4 +1,6 @@
 Implemented:
+- Messaging Parsing
+- Error Handler
 - Connection + authorization
 - Events + event listening
 - Abstract websockets interface
